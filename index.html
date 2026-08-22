@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nissan Skyline GT-R R34 | A Lenda</title>
+    <style>
+        /* Reset e Fontes */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0d0d0d;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(13, 13, 13, 1)), 
+                        url('https://images.unsplash.com/photo-1617814076367-b759c7d7e738?q=80&w=1920') no-repeat center center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: #00d2ff;
+            text-shadow: 0 0 15px rgba(0, 210, 255, 0.5);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin: 20px 0 30px;
+            color: #ccc;
+            max-width: 600px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #00d2ff;
+            color: #0d0d0d;
+            padding: 12px 30px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 5px;
+            text-transform: uppercase;
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #0099cc;
+            box-shadow: 0 0 15px rgba(0, 210, 255, 0.8);
+            color: #fff;
+        }
+
+        /* Especificações */
+        .specs {
+            padding: 80px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .specs h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: #00d2ff;
+        }
+
+        .grid-specs {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #1a1a1a;
+            padding: 30px;
+            border-radius: 8px;
+            border-left: 4px solid #00d2ff;
+            text-align: center;
+        }
+
+        .card h3 {
+            font-size: 1.1rem;
+            color: #888;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #050505;
+            color: #666;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Skyline GT-R R34</h1>
+        <p>Engenharia japonesa de alta performance. O ícone das pistas e da cultura automotiva pronto para ser dominado.</p>
+        <a href="#specs" class="btn">Conheça os Detalhes</a>
+    </section>
+
+    <!-- Especificações -->
+    <section class="specs" id="specs">
+        <h2>Especificações Técnicas</h2>
+        <div class="grid-specs">
+            <div class="card">
+                <h3>Motor</h3>
+                <p>RB26DETT Twin-Turbo</p>
+            </div>
+            <div class="card">
+                <h3>Potência Original</h3>
+                <p>280 CV</p>
+            </div>
+            <div class="card">
+                <h3>Tração</h3>
+                <p>ATTESA E-TS Pro (AWD)</p>
+            </div>
+            <div class="card">
+                <h3>Câmbio</h3>
+                <p>Manual 6 Marchas (Getrag)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; Landing Page Demonstrativa — Nissan Skyline GT-R R34</p>
+    </footer>
+
+</body>
+</html>
